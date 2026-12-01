@@ -4,10 +4,10 @@ This lab goes over the design, testing, and complete integration of an interrupt
 # Design Summary
 The module itself contains 5 inputs and 1 output that represents the level triggered interrupt output. Reset is active high but is synchronous to the clock. The module detects the rising edge and updates int_out accordingly. Module was tested in simulation for functionality. 
 
-<img width="503" height="291" alt="image" src="https://github.com/user-attachments/assets/2e5557cf-f932-4d9b-82a7-9c1e8d1d7c52" />
+<img width="500" height="275" alt="image" src="https://github.com/user-attachments/assets/02a0c062-483b-4502-a3c0-5e5809f59e10" />
 
 # Verification and Results
-<img width="623" height="110" alt="image" src="https://github.com/user-attachments/assets/3f6fdb73-e529-4fdb-8493-608dfdc2b5a7" />
+<img width="596" height="143" alt="image" src="https://github.com/user-attachments/assets/f287e961-b982-4454-a69b-a550b1ec43ea" />
 
 The design was verified through a testbench on Vivado in which it passed all functionality for asserting int_out and resetting properly. All signals in the simulation were properly asserted/deasserted according to the interrupt module conditions.
 
